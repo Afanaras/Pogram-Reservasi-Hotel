@@ -8,13 +8,9 @@ Seluruh struktur data inti (**Dynamic Array, Linked List, Stack, Queue, Binary S
 
 ## Identitas Kelompok
 
-- **Nomor / Nama Kelompok**: Kelompok 6 (`[Isi Nama Kelompok]`)
-- **Ketua Kelompok**: `[Nama Ketua]` (`[NIM]`)
-- **Anggota 1**: `[Nama Anggota 1]` (`[NIM]`)
-- **Anggota 2**: `[Nama Anggota 2]` (`[NIM]`)
-- **Anggota 3**: `[Nama Anggota 3]` (`[NIM]`)
-- **Anggota 4**: `[Nama Anggota 4]` (`[NIM]`)
-
+- **Nomor / Nama Kelompok**: Kelompok 6
+- **Anggota 1**: `Muhammad Afan Al-Farras` (`12550111838`)
+- **Anggota 2**: `Zikri Fitriyanda` (`1255011547`)
 ---
 
 ## Struktur Data yang Diimplementasikan & Perannya
