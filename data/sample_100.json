@@ -1,0 +1,2065 @@
+{
+  "metadata": {
+    "description": "Dataset Simulasi Sistem Reservasi Hotel (Kasus 6)",
+    "record_count": 100,
+    "is_simulated": true
+  },
+  "rooms": [
+    {
+      "room_id": 143,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 142,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 192,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 110,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 166,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 151,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 102,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 171,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 116,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 179,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 174,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 111,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 156,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 157,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 173,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 146,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 149,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 193,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 177,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 138,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 131,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 122,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 133,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 197,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 181,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 150,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 184,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 127,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 188,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 134,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 109,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 148,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 160,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 164,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 175,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 145,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 199,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 153,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 186,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 113,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 137,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 124,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 140,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 141,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 119,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 167,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 162,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 161,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 108,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 135,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 200,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 147,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 103,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 152,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 117,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 139,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 159,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 169,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 123,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 163,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 125,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 106,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 107,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 168,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 183,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 120,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 180,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 144,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 191,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 121,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 101,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 196,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 158,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 194,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 154,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 190,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 126,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 172,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 185,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 178,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 165,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 130,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 128,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 189,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 198,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 105,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 155,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 176,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 112,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 170,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 187,
+      "room_type": "Suite",
+      "price": 950000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 114,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 118,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 129,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 132,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 136,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 195,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 104,
+      "room_type": "Presidential",
+      "price": 2500000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 115,
+      "room_type": "Deluxe",
+      "price": 550000,
+      "status": "Tersedia"
+    },
+    {
+      "room_id": 182,
+      "room_type": "Standard",
+      "price": 350000,
+      "status": "Tersedia"
+    }
+  ],
+  "guests": [
+    {
+      "guest_id": "TM00001",
+      "name": "Dewi Utami 1",
+      "contact": "0800-0000-0001"
+    },
+    {
+      "guest_id": "TM00002",
+      "name": "Nadia Hidayat 2",
+      "contact": "0800-0000-0002"
+    },
+    {
+      "guest_id": "TM00003",
+      "name": "Nadia Permata 3",
+      "contact": "0800-0000-0003"
+    },
+    {
+      "guest_id": "TM00004",
+      "name": "Oki Setiawan 4",
+      "contact": "0800-0000-0004"
+    },
+    {
+      "guest_id": "TM00005",
+      "name": "Budi Utami 5",
+      "contact": "0800-0000-0005"
+    },
+    {
+      "guest_id": "TM00006",
+      "name": "Vina Utami 6",
+      "contact": "0800-0000-0006"
+    },
+    {
+      "guest_id": "TM00007",
+      "name": "Dewi Pratama 7",
+      "contact": "0800-0000-0007"
+    },
+    {
+      "guest_id": "TM00008",
+      "name": "Maya Setiawan 8",
+      "contact": "0800-0000-0008"
+    },
+    {
+      "guest_id": "TM00009",
+      "name": "Kartika Santoso 9",
+      "contact": "0800-0000-0009"
+    },
+    {
+      "guest_id": "TM00010",
+      "name": "Hana Wijaya 10",
+      "contact": "0800-0000-0010"
+    },
+    {
+      "guest_id": "TM00011",
+      "name": "Gilang Saputra 11",
+      "contact": "0800-0000-0011"
+    },
+    {
+      "guest_id": "TM00012",
+      "name": "Oki Lestari 12",
+      "contact": "0800-0000-0012"
+    },
+    {
+      "guest_id": "TM00013",
+      "name": "Nadia Lestari 13",
+      "contact": "0800-0000-0013"
+    },
+    {
+      "guest_id": "TM00014",
+      "name": "Indra Nugroho 14",
+      "contact": "0800-0000-0014"
+    },
+    {
+      "guest_id": "TM00015",
+      "name": "Hana Santoso 15",
+      "contact": "0800-0000-0015"
+    },
+    {
+      "guest_id": "TM00016",
+      "name": "Oki Saputra 16",
+      "contact": "0800-0000-0016"
+    },
+    {
+      "guest_id": "TM00017",
+      "name": "Dewi Pratama 17",
+      "contact": "0800-0000-0017"
+    },
+    {
+      "guest_id": "TM00018",
+      "name": "Vina Saputra 18",
+      "contact": "0800-0000-0018"
+    },
+    {
+      "guest_id": "TM00019",
+      "name": "Adi Santoso 19",
+      "contact": "0800-0000-0019"
+    },
+    {
+      "guest_id": "TM00020",
+      "name": "Hana Lestari 20",
+      "contact": "0800-0000-0020"
+    },
+    {
+      "guest_id": "TM00021",
+      "name": "Nadia Nugroho 21",
+      "contact": "0800-0000-0021"
+    },
+    {
+      "guest_id": "TM00022",
+      "name": "Putri Wijaya 22",
+      "contact": "0800-0000-0022"
+    },
+    {
+      "guest_id": "TM00023",
+      "name": "Maya Pratama 23",
+      "contact": "0800-0000-0023"
+    },
+    {
+      "guest_id": "TM00024",
+      "name": "Fitri Permata 24",
+      "contact": "0800-0000-0024"
+    },
+    {
+      "guest_id": "TM00025",
+      "name": "Adi Permata 25",
+      "contact": "0800-0000-0025"
+    },
+    {
+      "guest_id": "TM00026",
+      "name": "Indra Nugroho 26",
+      "contact": "0800-0000-0026"
+    },
+    {
+      "guest_id": "TM00027",
+      "name": "Joko Permata 27",
+      "contact": "0800-0000-0027"
+    },
+    {
+      "guest_id": "TM00028",
+      "name": "Yusuf Setiawan 28",
+      "contact": "0800-0000-0028"
+    },
+    {
+      "guest_id": "TM00029",
+      "name": "Siti Utami 29",
+      "contact": "0800-0000-0029"
+    },
+    {
+      "guest_id": "TM00030",
+      "name": "Yusuf Nugroho 30",
+      "contact": "0800-0000-0030"
+    },
+    {
+      "guest_id": "TM00031",
+      "name": "Eko Wijaya 31",
+      "contact": "0800-0000-0031"
+    },
+    {
+      "guest_id": "TM00032",
+      "name": "Joko Wijaya 32",
+      "contact": "0800-0000-0032"
+    },
+    {
+      "guest_id": "TM00033",
+      "name": "Budi Rahmawati 33",
+      "contact": "0800-0000-0033"
+    },
+    {
+      "guest_id": "TM00034",
+      "name": "Zahra Saputra 34",
+      "contact": "0800-0000-0034"
+    },
+    {
+      "guest_id": "TM00035",
+      "name": "Budi Setiawan 35",
+      "contact": "0800-0000-0035"
+    },
+    {
+      "guest_id": "TM00036",
+      "name": "Kartika Pratama 36",
+      "contact": "0800-0000-0036"
+    },
+    {
+      "guest_id": "TM00037",
+      "name": "Budi Rahmawati 37",
+      "contact": "0800-0000-0037"
+    },
+    {
+      "guest_id": "TM00038",
+      "name": "Putri Saputra 38",
+      "contact": "0800-0000-0038"
+    },
+    {
+      "guest_id": "TM00039",
+      "name": "Rian Lestari 39",
+      "contact": "0800-0000-0039"
+    },
+    {
+      "guest_id": "TM00040",
+      "name": "Budi Saputra 40",
+      "contact": "0800-0000-0040"
+    },
+    {
+      "guest_id": "TM00041",
+      "name": "Citra Lestari 41",
+      "contact": "0800-0000-0041"
+    },
+    {
+      "guest_id": "TM00042",
+      "name": "Citra Rahmawati 42",
+      "contact": "0800-0000-0042"
+    },
+    {
+      "guest_id": "TM00043",
+      "name": "Citra Utami 43",
+      "contact": "0800-0000-0043"
+    },
+    {
+      "guest_id": "TM00044",
+      "name": "Hana Permata 44",
+      "contact": "0800-0000-0044"
+    },
+    {
+      "guest_id": "TM00045",
+      "name": "Dewi Rahmawati 45",
+      "contact": "0800-0000-0045"
+    },
+    {
+      "guest_id": "TM00046",
+      "name": "Hana Rahmawati 46",
+      "contact": "0800-0000-0046"
+    },
+    {
+      "guest_id": "TM00047",
+      "name": "Umar Pratama 47",
+      "contact": "0800-0000-0047"
+    },
+    {
+      "guest_id": "TM00048",
+      "name": "Umar Santoso 48",
+      "contact": "0800-0000-0048"
+    },
+    {
+      "guest_id": "TM00049",
+      "name": "Nadia Utami 49",
+      "contact": "0800-0000-0049"
+    },
+    {
+      "guest_id": "TM00050",
+      "name": "Tari Rahmawati 50",
+      "contact": "0800-0000-0050"
+    },
+    {
+      "guest_id": "TM00051",
+      "name": "Rian Hidayat 51",
+      "contact": "0800-0000-0051"
+    },
+    {
+      "guest_id": "TM00052",
+      "name": "Indra Wijaya 52",
+      "contact": "0800-0000-0052"
+    },
+    {
+      "guest_id": "TM00053",
+      "name": "Wahyu Setiawan 53",
+      "contact": "0800-0000-0053"
+    },
+    {
+      "guest_id": "TM00054",
+      "name": "Kartika Wijaya 54",
+      "contact": "0800-0000-0054"
+    },
+    {
+      "guest_id": "TM00055",
+      "name": "Indra Permata 55",
+      "contact": "0800-0000-0055"
+    },
+    {
+      "guest_id": "TM00056",
+      "name": "Eko Utami 56",
+      "contact": "0800-0000-0056"
+    },
+    {
+      "guest_id": "TM00057",
+      "name": "Vina Kusuma 57",
+      "contact": "0800-0000-0057"
+    },
+    {
+      "guest_id": "TM00058",
+      "name": "Oki Hidayat 58",
+      "contact": "0800-0000-0058"
+    },
+    {
+      "guest_id": "TM00059",
+      "name": "Citra Pratama 59",
+      "contact": "0800-0000-0059"
+    },
+    {
+      "guest_id": "TM00060",
+      "name": "Oki Rahmawati 60",
+      "contact": "0800-0000-0060"
+    },
+    {
+      "guest_id": "TM00061",
+      "name": "Tari Santoso 61",
+      "contact": "0800-0000-0061"
+    },
+    {
+      "guest_id": "TM00062",
+      "name": "Citra Saputra 62",
+      "contact": "0800-0000-0062"
+    },
+    {
+      "guest_id": "TM00063",
+      "name": "Gilang Saputra 63",
+      "contact": "0800-0000-0063"
+    },
+    {
+      "guest_id": "TM00064",
+      "name": "Indra Lestari 64",
+      "contact": "0800-0000-0064"
+    },
+    {
+      "guest_id": "TM00065",
+      "name": "Lukman Santoso 65",
+      "contact": "0800-0000-0065"
+    },
+    {
+      "guest_id": "TM00066",
+      "name": "Hana Hidayat 66",
+      "contact": "0800-0000-0066"
+    },
+    {
+      "guest_id": "TM00067",
+      "name": "Joko Lestari 67",
+      "contact": "0800-0000-0067"
+    },
+    {
+      "guest_id": "TM00068",
+      "name": "Oki Saputra 68",
+      "contact": "0800-0000-0068"
+    },
+    {
+      "guest_id": "TM00069",
+      "name": "Yusuf Kusuma 69",
+      "contact": "0800-0000-0069"
+    },
+    {
+      "guest_id": "TM00070",
+      "name": "Umar Utami 70",
+      "contact": "0800-0000-0070"
+    },
+    {
+      "guest_id": "TM00071",
+      "name": "Rian Pratama 71",
+      "contact": "0800-0000-0071"
+    },
+    {
+      "guest_id": "TM00072",
+      "name": "Wahyu Saputra 72",
+      "contact": "0800-0000-0072"
+    },
+    {
+      "guest_id": "TM00073",
+      "name": "Joko Utami 73",
+      "contact": "0800-0000-0073"
+    },
+    {
+      "guest_id": "TM00074",
+      "name": "Dewi Lestari 74",
+      "contact": "0800-0000-0074"
+    },
+    {
+      "guest_id": "TM00075",
+      "name": "Indra Santoso 75",
+      "contact": "0800-0000-0075"
+    },
+    {
+      "guest_id": "TM00076",
+      "name": "Dewi Setiawan 76",
+      "contact": "0800-0000-0076"
+    },
+    {
+      "guest_id": "TM00077",
+      "name": "Siti Lestari 77",
+      "contact": "0800-0000-0077"
+    },
+    {
+      "guest_id": "TM00078",
+      "name": "Indra Kusuma 78",
+      "contact": "0800-0000-0078"
+    },
+    {
+      "guest_id": "TM00079",
+      "name": "Umar Wijaya 79",
+      "contact": "0800-0000-0079"
+    },
+    {
+      "guest_id": "TM00080",
+      "name": "Yusuf Hidayat 80",
+      "contact": "0800-0000-0080"
+    },
+    {
+      "guest_id": "TM00081",
+      "name": "Gilang Utami 81",
+      "contact": "0800-0000-0081"
+    },
+    {
+      "guest_id": "TM00082",
+      "name": "Vina Kusuma 82",
+      "contact": "0800-0000-0082"
+    },
+    {
+      "guest_id": "TM00083",
+      "name": "Rian Nugroho 83",
+      "contact": "0800-0000-0083"
+    },
+    {
+      "guest_id": "TM00084",
+      "name": "Indra Pratama 84",
+      "contact": "0800-0000-0084"
+    },
+    {
+      "guest_id": "TM00085",
+      "name": "Citra Utami 85",
+      "contact": "0800-0000-0085"
+    },
+    {
+      "guest_id": "TM00086",
+      "name": "Nadia Kusuma 86",
+      "contact": "0800-0000-0086"
+    },
+    {
+      "guest_id": "TM00087",
+      "name": "Budi Pratama 87",
+      "contact": "0800-0000-0087"
+    },
+    {
+      "guest_id": "TM00088",
+      "name": "Kartika Lestari 88",
+      "contact": "0800-0000-0088"
+    },
+    {
+      "guest_id": "TM00089",
+      "name": "Vina Kusuma 89",
+      "contact": "0800-0000-0089"
+    },
+    {
+      "guest_id": "TM00090",
+      "name": "Fitri Setiawan 90",
+      "contact": "0800-0000-0090"
+    },
+    {
+      "guest_id": "TM00091",
+      "name": "Oki Saputra 91",
+      "contact": "0800-0000-0091"
+    },
+    {
+      "guest_id": "TM00092",
+      "name": "Yusuf Permata 92",
+      "contact": "0800-0000-0092"
+    },
+    {
+      "guest_id": "TM00093",
+      "name": "Siti Pratama 93",
+      "contact": "0800-0000-0093"
+    },
+    {
+      "guest_id": "TM00094",
+      "name": "Dewi Santoso 94",
+      "contact": "0800-0000-0094"
+    },
+    {
+      "guest_id": "TM00095",
+      "name": "Yusuf Lestari 95",
+      "contact": "0800-0000-0095"
+    },
+    {
+      "guest_id": "TM00096",
+      "name": "Siti Pratama 96",
+      "contact": "0800-0000-0096"
+    },
+    {
+      "guest_id": "TM00097",
+      "name": "Lukman Rahmawati 97",
+      "contact": "0800-0000-0097"
+    },
+    {
+      "guest_id": "TM00098",
+      "name": "Siti Lestari 98",
+      "contact": "0800-0000-0098"
+    },
+    {
+      "guest_id": "TM00099",
+      "name": "Nadia Lestari 99",
+      "contact": "0800-0000-0099"
+    },
+    {
+      "guest_id": "TM00100",
+      "name": "Budi Kusuma 100",
+      "contact": "0800-0000-0100"
+    }
+  ],
+  "reservations": [
+    {
+      "reservation_id": "RSV00001",
+      "guest_id": "TM00001",
+      "room_id": 143,
+      "check_in_date": "2026-12-01",
+      "check_out_date": "2026-12-03",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00002",
+      "guest_id": "TM00002",
+      "room_id": 142,
+      "check_in_date": "2026-12-02",
+      "check_out_date": "2026-12-04",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00003",
+      "guest_id": "TM00003",
+      "room_id": 192,
+      "check_in_date": "2026-12-03",
+      "check_out_date": "2026-12-05",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00004",
+      "guest_id": "TM00004",
+      "room_id": 110,
+      "check_in_date": "2026-12-04",
+      "check_out_date": "2026-12-06",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00005",
+      "guest_id": "TM00005",
+      "room_id": 166,
+      "check_in_date": "2026-12-05",
+      "check_out_date": "2026-12-07",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00006",
+      "guest_id": "TM00006",
+      "room_id": 151,
+      "check_in_date": "2026-12-06",
+      "check_out_date": "2026-12-08",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00007",
+      "guest_id": "TM00007",
+      "room_id": 102,
+      "check_in_date": "2026-12-07",
+      "check_out_date": "2026-12-09",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00008",
+      "guest_id": "TM00008",
+      "room_id": 171,
+      "check_in_date": "2026-12-08",
+      "check_out_date": "2026-12-10",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00009",
+      "guest_id": "TM00009",
+      "room_id": 116,
+      "check_in_date": "2026-12-09",
+      "check_out_date": "2026-12-11",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00010",
+      "guest_id": "TM00010",
+      "room_id": 179,
+      "check_in_date": "2026-12-10",
+      "check_out_date": "2026-12-12",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00011",
+      "guest_id": "TM00011",
+      "room_id": 174,
+      "check_in_date": "2026-12-11",
+      "check_out_date": "2026-12-13",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00012",
+      "guest_id": "TM00012",
+      "room_id": 111,
+      "check_in_date": "2026-12-12",
+      "check_out_date": "2026-12-14",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00013",
+      "guest_id": "TM00013",
+      "room_id": 156,
+      "check_in_date": "2026-12-13",
+      "check_out_date": "2026-12-15",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00014",
+      "guest_id": "TM00014",
+      "room_id": 157,
+      "check_in_date": "2026-12-14",
+      "check_out_date": "2026-12-16",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00015",
+      "guest_id": "TM00015",
+      "room_id": 173,
+      "check_in_date": "2026-12-15",
+      "check_out_date": "2026-12-17",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00016",
+      "guest_id": "TM00016",
+      "room_id": 146,
+      "check_in_date": "2026-12-16",
+      "check_out_date": "2026-12-18",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00017",
+      "guest_id": "TM00017",
+      "room_id": 149,
+      "check_in_date": "2026-12-17",
+      "check_out_date": "2026-12-19",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00018",
+      "guest_id": "TM00018",
+      "room_id": 193,
+      "check_in_date": "2026-12-18",
+      "check_out_date": "2026-12-20",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00019",
+      "guest_id": "TM00019",
+      "room_id": 177,
+      "check_in_date": "2026-12-19",
+      "check_out_date": "2026-12-21",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00020",
+      "guest_id": "TM00020",
+      "room_id": 138,
+      "check_in_date": "2026-12-20",
+      "check_out_date": "2026-12-22",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00021",
+      "guest_id": "TM00021",
+      "room_id": 131,
+      "check_in_date": "2026-12-01",
+      "check_out_date": "2026-12-03",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00022",
+      "guest_id": "TM00022",
+      "room_id": 122,
+      "check_in_date": "2026-12-02",
+      "check_out_date": "2026-12-04",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00023",
+      "guest_id": "TM00023",
+      "room_id": 133,
+      "check_in_date": "2026-12-03",
+      "check_out_date": "2026-12-05",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00024",
+      "guest_id": "TM00024",
+      "room_id": 197,
+      "check_in_date": "2026-12-04",
+      "check_out_date": "2026-12-06",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00025",
+      "guest_id": "TM00025",
+      "room_id": 181,
+      "check_in_date": "2026-12-05",
+      "check_out_date": "2026-12-07",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00026",
+      "guest_id": "TM00026",
+      "room_id": 150,
+      "check_in_date": "2026-12-06",
+      "check_out_date": "2026-12-08",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00027",
+      "guest_id": "TM00027",
+      "room_id": 184,
+      "check_in_date": "2026-12-07",
+      "check_out_date": "2026-12-09",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00028",
+      "guest_id": "TM00028",
+      "room_id": 127,
+      "check_in_date": "2026-12-08",
+      "check_out_date": "2026-12-10",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00029",
+      "guest_id": "TM00029",
+      "room_id": 188,
+      "check_in_date": "2026-12-09",
+      "check_out_date": "2026-12-11",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00030",
+      "guest_id": "TM00030",
+      "room_id": 134,
+      "check_in_date": "2026-12-10",
+      "check_out_date": "2026-12-12",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00031",
+      "guest_id": "TM00031",
+      "room_id": 109,
+      "check_in_date": "2026-12-11",
+      "check_out_date": "2026-12-13",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00032",
+      "guest_id": "TM00032",
+      "room_id": 148,
+      "check_in_date": "2026-12-12",
+      "check_out_date": "2026-12-14",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00033",
+      "guest_id": "TM00033",
+      "room_id": 160,
+      "check_in_date": "2026-12-13",
+      "check_out_date": "2026-12-15",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00034",
+      "guest_id": "TM00034",
+      "room_id": 164,
+      "check_in_date": "2026-12-14",
+      "check_out_date": "2026-12-16",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00035",
+      "guest_id": "TM00035",
+      "room_id": 175,
+      "check_in_date": "2026-12-15",
+      "check_out_date": "2026-12-17",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00036",
+      "guest_id": "TM00036",
+      "room_id": 145,
+      "check_in_date": "2026-12-16",
+      "check_out_date": "2026-12-18",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00037",
+      "guest_id": "TM00037",
+      "room_id": 199,
+      "check_in_date": "2026-12-17",
+      "check_out_date": "2026-12-19",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00038",
+      "guest_id": "TM00038",
+      "room_id": 153,
+      "check_in_date": "2026-12-18",
+      "check_out_date": "2026-12-20",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00039",
+      "guest_id": "TM00039",
+      "room_id": 186,
+      "check_in_date": "2026-12-19",
+      "check_out_date": "2026-12-21",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00040",
+      "guest_id": "TM00040",
+      "room_id": 113,
+      "check_in_date": "2026-12-20",
+      "check_out_date": "2026-12-22",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00041",
+      "guest_id": "TM00041",
+      "room_id": 137,
+      "check_in_date": "2026-12-01",
+      "check_out_date": "2026-12-03",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00042",
+      "guest_id": "TM00042",
+      "room_id": 124,
+      "check_in_date": "2026-12-02",
+      "check_out_date": "2026-12-04",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00043",
+      "guest_id": "TM00043",
+      "room_id": 140,
+      "check_in_date": "2026-12-03",
+      "check_out_date": "2026-12-05",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00044",
+      "guest_id": "TM00044",
+      "room_id": 141,
+      "check_in_date": "2026-12-04",
+      "check_out_date": "2026-12-06",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00045",
+      "guest_id": "TM00045",
+      "room_id": 119,
+      "check_in_date": "2026-12-05",
+      "check_out_date": "2026-12-07",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00046",
+      "guest_id": "TM00046",
+      "room_id": 167,
+      "check_in_date": "2026-12-06",
+      "check_out_date": "2026-12-08",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00047",
+      "guest_id": "TM00047",
+      "room_id": 162,
+      "check_in_date": "2026-12-07",
+      "check_out_date": "2026-12-09",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00048",
+      "guest_id": "TM00048",
+      "room_id": 161,
+      "check_in_date": "2026-12-08",
+      "check_out_date": "2026-12-10",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00049",
+      "guest_id": "TM00049",
+      "room_id": 108,
+      "check_in_date": "2026-12-09",
+      "check_out_date": "2026-12-11",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00050",
+      "guest_id": "TM00050",
+      "room_id": 135,
+      "check_in_date": "2026-12-10",
+      "check_out_date": "2026-12-12",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00051",
+      "guest_id": "TM00051",
+      "room_id": 200,
+      "check_in_date": "2026-12-11",
+      "check_out_date": "2026-12-13",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00052",
+      "guest_id": "TM00052",
+      "room_id": 147,
+      "check_in_date": "2026-12-12",
+      "check_out_date": "2026-12-14",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00053",
+      "guest_id": "TM00053",
+      "room_id": 103,
+      "check_in_date": "2026-12-13",
+      "check_out_date": "2026-12-15",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00054",
+      "guest_id": "TM00054",
+      "room_id": 152,
+      "check_in_date": "2026-12-14",
+      "check_out_date": "2026-12-16",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00055",
+      "guest_id": "TM00055",
+      "room_id": 117,
+      "check_in_date": "2026-12-15",
+      "check_out_date": "2026-12-17",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00056",
+      "guest_id": "TM00056",
+      "room_id": 139,
+      "check_in_date": "2026-12-16",
+      "check_out_date": "2026-12-18",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00057",
+      "guest_id": "TM00057",
+      "room_id": 159,
+      "check_in_date": "2026-12-17",
+      "check_out_date": "2026-12-19",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00058",
+      "guest_id": "TM00058",
+      "room_id": 169,
+      "check_in_date": "2026-12-18",
+      "check_out_date": "2026-12-20",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00059",
+      "guest_id": "TM00059",
+      "room_id": 123,
+      "check_in_date": "2026-12-19",
+      "check_out_date": "2026-12-21",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00060",
+      "guest_id": "TM00060",
+      "room_id": 163,
+      "check_in_date": "2026-12-20",
+      "check_out_date": "2026-12-22",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00061",
+      "guest_id": "TM00061",
+      "room_id": 125,
+      "check_in_date": "2026-12-01",
+      "check_out_date": "2026-12-03",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00062",
+      "guest_id": "TM00062",
+      "room_id": 106,
+      "check_in_date": "2026-12-02",
+      "check_out_date": "2026-12-04",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00063",
+      "guest_id": "TM00063",
+      "room_id": 107,
+      "check_in_date": "2026-12-03",
+      "check_out_date": "2026-12-05",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00064",
+      "guest_id": "TM00064",
+      "room_id": 168,
+      "check_in_date": "2026-12-04",
+      "check_out_date": "2026-12-06",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00065",
+      "guest_id": "TM00065",
+      "room_id": 183,
+      "check_in_date": "2026-12-05",
+      "check_out_date": "2026-12-07",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00066",
+      "guest_id": "TM00066",
+      "room_id": 120,
+      "check_in_date": "2026-12-06",
+      "check_out_date": "2026-12-08",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00067",
+      "guest_id": "TM00067",
+      "room_id": 180,
+      "check_in_date": "2026-12-07",
+      "check_out_date": "2026-12-09",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00068",
+      "guest_id": "TM00068",
+      "room_id": 144,
+      "check_in_date": "2026-12-08",
+      "check_out_date": "2026-12-10",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00069",
+      "guest_id": "TM00069",
+      "room_id": 191,
+      "check_in_date": "2026-12-09",
+      "check_out_date": "2026-12-11",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00070",
+      "guest_id": "TM00070",
+      "room_id": 121,
+      "check_in_date": "2026-12-10",
+      "check_out_date": "2026-12-12",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00071",
+      "guest_id": "TM00071",
+      "room_id": 101,
+      "check_in_date": "2026-12-11",
+      "check_out_date": "2026-12-13",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00072",
+      "guest_id": "TM00072",
+      "room_id": 196,
+      "check_in_date": "2026-12-12",
+      "check_out_date": "2026-12-14",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00073",
+      "guest_id": "TM00073",
+      "room_id": 158,
+      "check_in_date": "2026-12-13",
+      "check_out_date": "2026-12-15",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00074",
+      "guest_id": "TM00074",
+      "room_id": 194,
+      "check_in_date": "2026-12-14",
+      "check_out_date": "2026-12-16",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00075",
+      "guest_id": "TM00075",
+      "room_id": 154,
+      "check_in_date": "2026-12-15",
+      "check_out_date": "2026-12-17",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00076",
+      "guest_id": "TM00076",
+      "room_id": 190,
+      "check_in_date": "2026-12-16",
+      "check_out_date": "2026-12-18",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00077",
+      "guest_id": "TM00077",
+      "room_id": 126,
+      "check_in_date": "2026-12-17",
+      "check_out_date": "2026-12-19",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00078",
+      "guest_id": "TM00078",
+      "room_id": 172,
+      "check_in_date": "2026-12-18",
+      "check_out_date": "2026-12-20",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00079",
+      "guest_id": "TM00079",
+      "room_id": 185,
+      "check_in_date": "2026-12-19",
+      "check_out_date": "2026-12-21",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00080",
+      "guest_id": "TM00080",
+      "room_id": 178,
+      "check_in_date": "2026-12-20",
+      "check_out_date": "2026-12-22",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00081",
+      "guest_id": "TM00081",
+      "room_id": 165,
+      "check_in_date": "2026-12-01",
+      "check_out_date": "2026-12-03",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00082",
+      "guest_id": "TM00082",
+      "room_id": 130,
+      "check_in_date": "2026-12-02",
+      "check_out_date": "2026-12-04",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00083",
+      "guest_id": "TM00083",
+      "room_id": 128,
+      "check_in_date": "2026-12-03",
+      "check_out_date": "2026-12-05",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00084",
+      "guest_id": "TM00084",
+      "room_id": 189,
+      "check_in_date": "2026-12-04",
+      "check_out_date": "2026-12-06",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00085",
+      "guest_id": "TM00085",
+      "room_id": 198,
+      "check_in_date": "2026-12-05",
+      "check_out_date": "2026-12-07",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00086",
+      "guest_id": "TM00086",
+      "room_id": 105,
+      "check_in_date": "2026-12-06",
+      "check_out_date": "2026-12-08",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00087",
+      "guest_id": "TM00087",
+      "room_id": 155,
+      "check_in_date": "2026-12-07",
+      "check_out_date": "2026-12-09",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00088",
+      "guest_id": "TM00088",
+      "room_id": 176,
+      "check_in_date": "2026-12-08",
+      "check_out_date": "2026-12-10",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00089",
+      "guest_id": "TM00089",
+      "room_id": 112,
+      "check_in_date": "2026-12-09",
+      "check_out_date": "2026-12-11",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00090",
+      "guest_id": "TM00090",
+      "room_id": 170,
+      "check_in_date": "2026-12-10",
+      "check_out_date": "2026-12-12",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00091",
+      "guest_id": "TM00091",
+      "room_id": 187,
+      "check_in_date": "2026-12-11",
+      "check_out_date": "2026-12-13",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00092",
+      "guest_id": "TM00092",
+      "room_id": 114,
+      "check_in_date": "2026-12-12",
+      "check_out_date": "2026-12-14",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00093",
+      "guest_id": "TM00093",
+      "room_id": 118,
+      "check_in_date": "2026-12-13",
+      "check_out_date": "2026-12-15",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00094",
+      "guest_id": "TM00094",
+      "room_id": 129,
+      "check_in_date": "2026-12-14",
+      "check_out_date": "2026-12-16",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00095",
+      "guest_id": "TM00095",
+      "room_id": 132,
+      "check_in_date": "2026-12-15",
+      "check_out_date": "2026-12-17",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00096",
+      "guest_id": "TM00096",
+      "room_id": 136,
+      "check_in_date": "2026-12-16",
+      "check_out_date": "2026-12-18",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00097",
+      "guest_id": "TM00097",
+      "room_id": 195,
+      "check_in_date": "2026-12-17",
+      "check_out_date": "2026-12-19",
+      "status": "Booking",
+      "payment_status": "Menunggu Pembayaran"
+    },
+    {
+      "reservation_id": "RSV00098",
+      "guest_id": "TM00098",
+      "room_id": 104,
+      "check_in_date": "2026-12-18",
+      "check_out_date": "2026-12-20",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00099",
+      "guest_id": "TM00099",
+      "room_id": 115,
+      "check_in_date": "2026-12-19",
+      "check_out_date": "2026-12-21",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    },
+    {
+      "reservation_id": "RSV00100",
+      "guest_id": "TM00100",
+      "room_id": 182,
+      "check_in_date": "2026-12-20",
+      "check_out_date": "2026-12-22",
+      "status": "Booking",
+      "payment_status": "Lunas"
+    }
+  ],
+  "areas": [
+    {
+      "from": "Lobby Resepsionis",
+      "to": "Restoran Utama",
+      "distance": 25
+    },
+    {
+      "from": "Lobby Resepsionis",
+      "to": "Lift Utama",
+      "distance": 15
+    },
+    {
+      "from": "Lift Utama",
+      "to": "Lorong Kamar Lt 1",
+      "distance": 10
+    },
+    {
+      "from": "Lift Utama",
+      "to": "Lorong Kamar Lt 2",
+      "distance": 15
+    },
+    {
+      "from": "Lift Utama",
+      "to": "Lorong Kamar Lt 3",
+      "distance": 20
+    },
+    {
+      "from": "Lift Utama",
+      "to": "Pusat Kebugaran & Gym",
+      "distance": 35
+    },
+    {
+      "from": "Restoran Utama",
+      "to": "Kolam Renang Outdoor",
+      "distance": 30
+    },
+    {
+      "from": "Kolam Renang Outdoor",
+      "to": "Spa & Sauna",
+      "distance": 20
+    },
+    {
+      "from": "Lift Utama",
+      "to": "Ballroom Acara",
+      "distance": 45
+    },
+    {
+      "from": "Lift Utama",
+      "to": "Rooftop Sky Lounge",
+      "distance": 50
+    }
+  ]
+}
